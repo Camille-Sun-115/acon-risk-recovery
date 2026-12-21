@@ -1,0 +1,30 @@
+{
+  "weights": [
+    0.0,
+    -0.35907861108051037,
+    0.0,
+    1.0287404326012206,
+    0.7376017858196019
+  ],
+  "bias": -3.881969248575578,
+  "threshold": 0.10123487988863016,
+  "arm": "rba-no-action",
+  "version": "risk-ablation-v1",
+  "reference": "17350be7c34fbab47dc497a9ff7aed4e6ebf4331ed821b0ea05211b8641779da",
+  "model": "gpt-6.1-terra",
+  "guide_hash": "0f032cfb72a8e5102ff3605f1605582a79e171c9614553dd34503d7ab0465281",
+  "features": [
+    "duplicate",
+    "error",
+    "repeat_api_args",
+    "repeat_observation",
+    "steps_log"
+  ],
+  "removed": [
+    "duplicate",
+    "repeat_api_args"
+  ],
+  "budget": 4,
+  "unit": 256,
+  "training_hash": "1b6f7a7d419bf9e4c7e49999d0005d988c0465183bf913ef7dc328c8ed5a02d2"
+}

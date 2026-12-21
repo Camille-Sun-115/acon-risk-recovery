@@ -1,0 +1,4 @@
+benchmark,variant,metric,full_score,acon_score,full_peak_k,acon_peak_k,source_table,peak_reduction_pct,score_delta
+AppWorld test-normal,UT+CO,accuracy_percent,56.0,56.5,9.93,7.33,1,26.18,0.5
+OfficeBench,UT,accuracy_percent,76.84,74.74,7.27,4.93,2a,32.19,-2.1
+8-objective QA,UT,EM_fraction,0.366,0.373,10.35,4.71,2b,54.49,0.007

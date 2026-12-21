@@ -1,0 +1,49 @@
+{
+  "loss_before": 2.549174149831136,
+  "loss_after": 1.7422562042872112,
+  "updates": 15,
+  "epochs": 3,
+  "train_seconds": 500.970605888,
+  "peak_GiB": 8.648694515228271,
+  "model": "Qwen/Qwen3-8B",
+  "trial": false,
+  "data_sha256": "91e6013b95696a7eb53c762583fc493b7fa754caa5f0b1d3e8eff827a0e4236c",
+  "train_n": 19,
+  "valid_n": 3,
+  "train_task_pool": [
+    "2-49_0",
+    "1-7_0",
+    "3-96_0",
+    "3-9_0",
+    "1-7_1",
+    "3-54_0",
+    "3-98_0",
+    "2-50_0",
+    "1-6_0",
+    "3-47_0",
+    "1-6_1",
+    "3-9_1",
+    "1-7_2",
+    "2-34_0",
+    "1-11_0",
+    "1-6_2"
+  ],
+  "valid_task_pool": [
+    "3-84_0",
+    "3-67_0",
+    "1-6_4"
+  ],
+  "max_len": 2048,
+  "truncated": 22,
+  "skipped": 0,
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "peft": "0.17.1",
+    "transformers": "4.55.4",
+    "bitsandbytes": "0.49.2"
+  },
+  "benchmark": "officebench",
+  "arm": "h-ut",
+  "role": "compressor"
+}
