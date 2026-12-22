@@ -1,6 +1,6 @@
 # ACON 复现与长程智能体的风险感知信息恢复
 
-[简略报告 · 10 页](docs/brief.pdf) · [完整报告 · 22 页](docs/full.pdf) · [论文入门](docs/paper.md) · [实验推导与案例](docs/experiment.md) · [运行工作流](WORKFLOW.md)
+[论文入门](docs/paper.md) · [实验推导与案例](docs/experiment.md) · [运行工作流](WORKFLOW.md)
 
 智能体查到订单号后，可能在接下来的几轮对话中把它压缩掉。等到填表时，它该重新查询，还是从历史记录中找回原文？本项目在 AppWorld、OfficeBench 和 8QA 上复现 [ACON](https://proceedings.mlr.press/v306/kang26b.html) 的部分实验，并在 AppWorld 上测试一种**根据失败风险选择性补回历史信息**的方法。
 

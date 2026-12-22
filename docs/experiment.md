@@ -1,6 +1,6 @@
 # 从一条 AppWorld 轨迹读懂风险感知恢复
 
-[报告正文](full.pdf) · [原论文入门指南](paper.md) · [逐题结果](../analysis/paired168.csv) · [离线复核](../verify_results.py)
+[原论文入门指南](paper.md) · [逐题结果](../analysis/paired168.csv) · [离线复核](../verify_results.py)
 
 ## 1. 先分清三个问题
 
